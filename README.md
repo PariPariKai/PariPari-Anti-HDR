@@ -36,7 +36,7 @@ Your PNGs appear **next to the originals**, with `_SDR` added to their names. Ex
 
 ### Appearance
 
-Click the swatches beside the flag to preview five themes. Star a palette to add it to Favorites. All palettes has more combinations from Sanzō Wada's first volume, with search by number. Apply saves your choice and Esc restores your previous theme.
+Click the swatches beside the flag to preview five themes. Star a palette to add it to Favorites. All palettes opens all 348 combinations from Sanzō Wada's first volume with search by number. Apply saves your choice and Esc restores your previous theme.
 
 ![Palette gallery](docs/images/palettes-en.png)
 
