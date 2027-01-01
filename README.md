@@ -22,7 +22,7 @@ The goal is simple: make it easier to share beautiful game screenshots with frie
 
 **[Download the latest Windows release](https://github.com/PariPariKai/PariPari-Anti-HDR/releases/latest)**
 
-Download `PariPari-Anti-HDR.exe` from **Assets** on the release page and run it.
+Download and run [**PariPari-Anti-HDR.exe**](https://github.com/PariPariKai/PariPari-Anti-HDR/releases/latest/download/PariPari-Anti-HDR.exe). The Windows ZIP under **Assets** includes both English and Russian guides.
 
 Windows x64. No installation, account or internet connection needed to use the app. Images are processed locally on your computer.
 
@@ -30,9 +30,17 @@ Windows x64. No installation, account or internet connection needed to use the a
 
 1. Drop your **HDR `.jxr` screenshots** into the window, or add files / open a folder.
 2. Click **Auto** for a starting point. Move the point in the adjustment pad to fine-tune brightness and saturation.
-3. Click **Save selected** or **Save all**.
+3. Click **Save PNG** or **Save all**.
 
 Your PNGs appear **next to the originals**, with `_SDR` added to their names. Existing files are not overwritten: another save gets a numbered name.
+
+### Appearance
+
+Click the swatches beside the flag to preview five themes. Star a palette to add it to Favorites. All palettes opens all 348 combinations from Sanzō Wada's first volume with search by number. Apply saves your choice and Esc restores your previous theme.
+
+![Palette gallery](docs/images/palettes-en.png)
+
+Swatches use [Matt DesLauriers' palette data](https://github.com/mattdesl/dictionary-of-colour-combinations) ([MIT license](docs/Wada-LICENSE.txt)). The app adjusts interface colors for readability on a dark background. The theme has no effect on exported pixels.
 
 ![PariPari Anti-HDR interface](docs/images/interface-en.png)
 

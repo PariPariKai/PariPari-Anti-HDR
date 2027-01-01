@@ -1,9 +1,9 @@
-﻿PariPari Anti-HDR (JXR-SDR) — version 1.7
+PariPari Anti-HDR (JXR-SDR) — version 1.9.1
 
 START
 Double-click PariPari-Anti-HDR.exe. No installation or internet needed.
 Uses the Windows JPEG XR codec and .NET Framework. Windows x64.
-Russian instructions: README.ru.txt.
+Русская инструкция в архиве — README.ru.txt.
 
 LANGUAGE
 English is the default. Click the flag button in the top-right corner to switch
@@ -15,12 +15,25 @@ and zoom. Your choice is remembered for future launches in:
 Native Windows dialog controls and OS error details follow your Windows
 language; the app's own titles, labels, tooltips and messages are translated.
 
+APPEARANCE
+Click the swatches beside the flag to preview Plum (307), Garden (311),
+Ice (49), Sunset (179) or Lagoon (281). Favorites shows your starred themes.
+All palettes opens all 348 combinations from Sanzō Wada's first volume.
+Back returns to the five picks and keeps your preview.
+Filter by color count and page through with the wheel or Page Up / Page Down.
+Enter a number or click a swatch to preview. Apply saves your choice.
+Esc or Cancel restores your original theme. Click a star or press F on a
+focused tile to toggle a favorite. Favorites persist even on Cancel.
+Settings are kept in palette.txt and favorites.txt beside language.txt.
+The theme has no effect on exported colors.
+Palette data by Matt DesLauriers, dictionary-of-colour-combinations (MIT).
+
 USAGE
-1. Add files with the file-plus icon, or open a folder with folder-plus.
-   You can also drop JXR files or folders into the window. Subfolders are
-   not scanned. The circular arrow above the list clears the list.
+1. Choose Add files, Folder or the empty preview. You can also drop files
+   or folders into the window. Subfolders are skipped. The × removes one
+   item from the list. The bin clears the list. Files remain on disk.
 2. Select an image. Scroll over its preview to zoom, drag to pan, double-click
-   to fit. The four-arrow icon toggles actual size and fit to window.
+   to fit. Use 1:1 or Fit below the preview.
 3. Drag the point in the adjustment pad: up/down for brightness,
    right/left for saturation. You can also edit the numbers or use arrow keys.
    Brightness: -5 to +5 EV. Color: 0 to 130% saturation.
@@ -30,11 +43,11 @@ USAGE
    Highlighted Auto means it is on. Click again to return to your previous
    manual values. Turning Auto on again starts a fresh automatic pass and
    discards earlier Auto corrections. Reset exits Auto and restores -3 EV / 50%.
-5. Save selected / Save all writes full-resolution SDR PNG next to each source.
+5. Save PNG / Save all writes full-resolution SDR PNG next to each source.
    With Auto on, each image uses its own settings, including your corrections.
    Unviewed images are analyzed during export. With Auto off, all images use
    the current manual settings. Zoom does not affect export resolution.
-6. Show PNG in folder reveals the selected image's result in Explorer, or opens
+6. Show in folder reveals the selected image's result in Explorer, or opens
    the last output folder. Stop finishes the current image and cancels the rest.
 
 Delete removes the selected list entry; files on disk are left intact.
@@ -57,6 +70,15 @@ Auto is a practical starting point, not a reconstruction of artistic intent.
 Saturation remains a manual preference; generative AI is not used.
 Preview and export use the same color conversion.
 
+SOURCE AND BUILD
+Source\Program.cs: conversion, UI, export and native folder picker.
+Source\Widgets.cs: icons, adjustment pad and image viewport.
+Source\AutoTone.cs: automatic luminance analysis and tone curve.
+Source\Localization.cs: English/Russian text and language preference.
+Source\Theme.cs: interface colors, buttons, flags and landscape artwork.
+The executable runs on its own; no external image file is needed.
+Source\build.ps1: build with the Windows .NET Framework compiler; no downloads.
+
 COMMAND LINE
 "PariPari-Anti-HDR.exe" --convert "input.jxr" "output-folder" 0 100
 The last two values are EV and saturation percentage (defaults: 0 and 100).
@@ -76,3 +98,6 @@ of image adjustments and zoom when switching languages.
 1.7: supplied banner, cyan/teal theme, angled panel and button outlines,
 hover states and flag language switch. Checked both languages, minimum window
 layout, preserved image adjustments/zoom, preference persistence and export.
+
+1.9.1 — checked quick themes, search by number, favorites, cancellation
+and saved selections. Three exported PNGs matched version 1.9 pixel for pixel.

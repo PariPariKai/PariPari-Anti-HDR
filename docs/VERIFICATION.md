@@ -15,3 +15,10 @@ The initial release was built and checked locally on Windows x64. These are comp
 - Confirmed that the visual redesign did not change the exported pixels.
 
 The processing pipeline is Windows scRGB decoding → exposure and luminance tone mapping → neutral-axis gamut compression → sRGB encoding → PNG. Alpha is composited onto black. Auto uses a bounded photographic heuristic, not image generation or an artistic-intent classifier.
+
+## 1.9.1
+
+- Opened the five quick themes in English and Russian and checked all 348 palette entries.
+- Tested favorites, number search, filters, paging, preview, cancel and persistence after restart.
+- Switched themes while retaining the loaded image and Auto corrections.
+- Checked single and batch export. The RGB pixels in three 2560 × 1440 PNGs matched the 1.9 results.
