@@ -64,7 +64,7 @@ HDR-to-SDR conversion compresses brightness and color into what an SDR image can
 
 The app uses the Windows JPEG XR codec and .NET Framework. It supports images up to 45 megapixels. No generative AI is used to process your screenshots.
 
-**How we made the comparison.** Both sides show the same 1:1 crop from a single AION 2 screenshot. On the left, Windows converts the HDR JXR directly to 8-bit SDR without tone mapping. The image may look different on an HDR display or in other viewers. On the right is the saved PNG. Version 1.9.1 reproduces it pixel for pixel at −3 EV and 60% saturation. Both crops are unretouched.
+**How we made the comparison.** Both sides show the same AION 2 frame at 1:1 scale. Only the crop along the diagonal differs. On the left, Windows converts the HDR JXR directly to 8-bit SDR without tone mapping. The image may look different on an HDR display or in other viewers. On the right is the saved PNG. Version 1.9.1 reproduces it pixel for pixel at −3 EV and 60% saturation. Both crops are unretouched.
 
 ## Command line
 
