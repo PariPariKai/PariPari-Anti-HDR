@@ -4,7 +4,7 @@
 
 [English](README.md) · [Русский](README.ru.md)
 
-![PariPari Anti-HDR — before and after promotional banner](docs/images/before-after-banner.png)
+![AION 2 — direct SDR display of an HDR JXR on the left and the same frame processed by PariPari Anti-HDR on the right](docs/images/before-after-banner.png)
 
 ## Why I made this
 
@@ -12,7 +12,7 @@ You take a great screenshot while playing on an HDR monitor, press **Alt+F1 in N
 
 I ran into this myself. I couldn't find a simple, easy-to-understand program that did what I wanted, so I decided to build one with **GPT-6 Astra**.
 
-Eight rounds of detailed changes and testing later, we had PariPari Anti-HDR. The ideas, design direction and UI decisions were mine; GPT-6 Astra handled the implementation. The banner artwork was also made with ChatGPT.
+Eight rounds of detailed changes and testing later, we had PariPari Anti-HDR. The ideas, design direction and UI decisions were mine; GPT-6 Astra handled the implementation. ChatGPT helped design the decorative frame around the screenshots.
 
 The goal is simple: make it easier to share beautiful game screenshots with friends.
 
@@ -64,7 +64,7 @@ HDR-to-SDR conversion compresses brightness and color into what an SDR image can
 
 The app uses the Windows JPEG XR codec and .NET Framework. It supports images up to 45 megapixels. No generative AI is used to process your screenshots.
 
-The comparison banner is promotional artwork created with ChatGPT. The interface screenshot shows the actual application.
+**How we made the comparison.** Both sides show the same 1:1 crop from a single AION 2 screenshot. On the left, Windows converts the HDR JXR directly to 8-bit SDR without tone mapping. The image may look different on an HDR display or in other viewers. On the right is the saved PNG. Version 1.9.1 reproduces it pixel for pixel at −3 EV and 60% saturation. Both crops are unretouched.
 
 ## Command line
 
